@@ -1,4 +1,4 @@
-# Biometric Detection with Retina-based Person Identification
+# ENHANCING BIOMETRIC SYSTEM IN RETINA SCANNING USING MACHINE LEARNING
 
 This project presents a biometric authentication system that uses retinal image analysis for person recognition and security applications. Retina-based biometrics are highly reliable because the vascular pattern of the retina is unique to each individual and remains stable over time, making it a strong candidate for secure identity verification in cybersecurity systems.
 
